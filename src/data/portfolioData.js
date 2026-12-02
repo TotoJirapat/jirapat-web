@@ -39,7 +39,7 @@ export const PROJECTS = [
     id: 3,
     rank: "03",
     title: "Application SmartSchool - Mobile & Web",
-    tech: ["Flutter", "Dart", "PHP Fast API", "MySQL", "QR Code"],
+    tech: ["Flutter", "Dart", "PHP", "MySQL", "QR Code", "Fast API"],
     layout: "mobile",
     images: [
       { src: "/images/ss-1.png", caption: "1. หน้า Login เลือกบทบาท (นักเรียน / คุณครู)" },
